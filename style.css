@@ -1,0 +1,749 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+label {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+}
+
+.add-btn {
+    font-weight: 700;
+    color: hsl(120, 33%, 90%);
+    background-color: hsl(120, 33%, 50%);
+    border: 2px hsl(120, 33%, 50%) solid;
+    border-radius: 7px;
+    padding: 7px 10px;
+    transition: 250ms;
+}
+
+.add-btn:focus,
+.add-btn:hover {
+    outline: none;
+    color: hsl(120, 33%, 11%);
+    background-color: hsl(120, 33%, 90%);
+    border: 2px hsl(120, 33%, 90%) solid;
+    box-shadow: 0 0 5px hsl(180, 100%, 25%);
+}
+
+#input-wrapper-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 1%;
+    background-color: rgba(18, 36, 18);
+    border-radius: 5px;
+    padding: 1%;
+    margin: 1%;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.input-form {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.form-span {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.name-form {
+    color: hsl(120, 33%, 50%);
+    border: 3px solid hsl(120, 33%, 11%);
+    border-radius: 5px;
+    transition: 250ms;
+    padding: 5px;
+    transition: 250ms;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+}
+
+.name-form:hover {
+    border: 3px solid hsl(180, 100%, 25%);
+    box-shadow: 0 0 5px hsl(180, 100%, 25%);
+}
+
+.name-form:focus {
+    outline: none;
+    border: 3px solid hsl(120, 44%, 44%);
+}
+
+.position-select {
+    padding: 5px 7px;
+    appearance: base-select;
+    transition: 250ms;
+}
+
+.position-select::picker {
+    appearance: base-select;
+    transition: 250ms;
+}
+
+#reset-btn {
+    font-weight: 700;
+    color: hsl(2, 83%, 45%);
+    background-color: hsl(64, 83%, 45%);
+    border: 2px hsl(64, 83%, 45%) solid;
+    border-radius: 7px;
+    padding: 7px 10px;
+    transition: 250ms;
+}
+
+#reset-btn:focus,
+#reset-btn:hover {
+    outline: none;
+    color: hsl(120, 33%, 90%);
+    background-color: hsl(2, 83%, 45%);
+    border: 2px hsl(2, 83%, 45%) solid;
+    box-shadow: 0 0 5px hsl(64, 83%, 45%);
+}
+
+#formation-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(18, 36, 18);
+    background-image: linear-gradient(to right, rgba(18, 36, 18, 0.5), rgba(0, 128, 128, 0.5)), url(./stadium[cut].jpg);
+    /* background-image: url(./stadium[cut].jpg); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 5px;
+    margin: 1%;
+    padding: 4% 0;
+}
+
+#pitch-img-wrapper {
+    display: flex;
+    background-color: hsl(120, 33%, 50%);
+    height: max-content;
+    width: max-content;
+    position: relative;
+}
+
+#pitch-img {
+    width: 675px;
+    height: 450px;
+}
+
+/* Home */
+/* GK */
+.player-HGK {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 47%;
+    left: 14%;
+}
+
+.details-HGK {
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-HGK {
+    display: inline-block;
+    background-color: purple;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+    position: relative;
+}
+
+/* B */
+.player-HLB {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 17%;
+    left: 25%;
+}
+
+.details-HLB {
+    content: "Left Back";
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-HLB {
+    display: inline-block;
+    background-color: blue;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+}
+
+.player-HLCB {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 38%;
+    left: 22%;
+}
+
+.icon-HLCB {
+    display: inline-block;
+    background-color: blue;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+}
+
+.details-HLCB {
+    content: "Left Center Back";
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.player-HRCB {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 38%;
+    left: 22%;
+}
+
+.icon-HRCB {
+    display: inline-block;
+    background-color: blue;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+}
+
+.details-HRCB {
+    content: "Right Center Back";
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.player-HRB {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 20%;
+    left: 25%;
+}
+
+.details-HRB {
+    content: "Right Back";
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-HRB {
+    display: inline-block;
+    background-color: blue;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+}
+
+/* MF */
+.player-HLMF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 25%;
+    left: 35%;
+}
+
+.details-HLMF {
+    content: "Left Midfielder";
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-HLMF {
+    display: inline-block;
+    background-color: yellow;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+}
+
+.player-HCMF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 47%;
+    left: 35%;
+}
+
+.details-HCMF {
+    content: "Center Midfielder";
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-HCMF {
+    display: inline-block;
+    background-color: yellow;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+}
+
+.player-HRMF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 27%;
+    left: 35%;
+}
+
+.details-HRMF {
+    content: "Right Midfielder";
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-HRMF {
+    display: inline-block;
+    background-color: yellow;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+}
+
+/* MF */
+.player-HLF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 20%;
+    left: 45%;
+}
+
+.details-HLF {
+    content: "Left Forward";
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    top: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-HLF {
+    display: inline-block;
+    background-color: red;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+}
+
+.player-HCF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 47%;
+    left: 45%;
+}
+
+.details-HCF {
+    content: "Center Forward";
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    top: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-HCF {
+    display: inline-block;
+    background-color: red;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+}
+
+.player-HRF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 23%;
+    left: 45%;
+}
+
+.details-HRF {
+    content: "Right Forward";
+    color: aqua;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    top: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-HRF {
+    display: inline-block;
+    background-color: red;
+    width: 1rem;
+    height: 1rem;
+    border: 2px dodgerblue solid;
+    border-radius: 100%;
+}
+
+/* Away */
+/* GK */
+.player-AGK {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 47%;
+    right: 14%;
+}
+
+.details-AGK {
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-AGK {
+    display: inline-block;
+    background-color: purple;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+    position: relative;
+}
+
+/* B */
+.player-ALB {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 17%;
+    right: 25%;
+}
+
+.details-ALB {
+    content: "Left Back";
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-ALB {
+    display: inline-block;
+    background-color: blue;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+}
+
+.player-ALCB {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 38%;
+    right: 22%;
+}
+
+.icon-ALCB {
+    display: inline-block;
+    background-color: blue;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+}
+
+.details-ALCB {
+    content: "Left Center Back";
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.player-ARCB {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 38%;
+    right: 22%;
+}
+
+.icon-ARCB {
+    display: inline-block;
+    background-color: blue;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+}
+
+.details-ARCB {
+    content: "Right Center Back";
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.player-ARB {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 20%;
+    right: 25%;
+}
+
+.details-ARB {
+    content: "Right Back";
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-ARB {
+    display: inline-block;
+    background-color: blue;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+}
+
+/* MF */
+.player-ALMF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 25%;
+    right: 35%;
+}
+
+.details-ALMF {
+    content: "Left Midfielder";
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-ALMF {
+    display: inline-block;
+    background-color: yellow;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+}
+
+.player-ACMF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 47%;
+    right: 35%;
+}
+
+.details-ACMF {
+    content: "Center Midfielder";
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-ACMF {
+    display: inline-block;
+    background-color: yellow;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+}
+
+.player-ARMF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 27%;
+    right: 35%;
+}
+
+.details-ARMF {
+    content: "Right Midfielder";
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    top: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-ARMF {
+    display: inline-block;
+    background-color: yellow;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+}
+
+/* MF */
+.player-ALF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 20%;
+    right: 45%;
+}
+
+.details-ALF {
+    content: "Left Forward";
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-ALF {
+    display: inline-block;
+    background-color: red;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+}
+
+.player-ACF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 47%;
+    right: 45%;
+}
+
+.details-ACF {
+    content: "Center Forward";
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    top: -200%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-ACF {
+    display: inline-block;
+    background-color: red;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+}
+
+.player-ARF {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 23%;
+    right: 45%;
+}
+
+.details-ARF {
+    content: "Right Forward";
+    color: red;
+    text-shadow: 1px 1px hsl(180, 100%, 25%);
+    position: absolute;
+    bottom: -100%;
+    left: -125%;
+    text-wrap-mode: nowrap;
+}
+
+.icon-ARF {
+    display: inline-block;
+    background-color: red;
+    width: 1rem;
+    height: 1rem;
+    border: 2px tomato solid;
+    border-radius: 100%;
+}
+
+@media screen and (max-width:900px) {
+    #input-wrapper-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .input-wrapper {
+        margin: 1%;
+    }
+}

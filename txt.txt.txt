@@ -1,0 +1,99 @@
+<!-- Home -->
+            <!-- GK -->
+            <div class="player-HGK">
+                <span class="icon-HGK"></span>
+                <span class="details-HGK">Goalkeeper</span>
+            </div>
+            <!-- B -->
+            <div class="player-HLB">
+                <span class="icon-HLB"></span>
+                <span class="details-HLB">Left Back</span>
+            </div>
+            <div class="player-HLCB">
+                <span class="icon-HLCB"></span>
+                <span class="details-HCLB">Left Center Back</span>
+            </div>
+            <div class="player-HRCB">
+                <span class="icon-HRCB"></span>
+                <span class="details-HCRB">Right Center Back</span>
+            </div>
+            <div class="player-HRB">
+                <span class="icon-HRB"></span>
+                <span class="details-HRB">Right Back</span>
+            </div>
+            <!-- MF -->
+            <div class="player-HLMF">
+                <span class="icon-HLMF"></span>
+                <span class="details-HLMF">Left Midfielder</span>
+            </div>
+            <div class="player-HCMF">
+                <span class="icon-HCMF"></span>
+                <span class="details-HCMF">Center Midfielder</span>
+            </div>
+            <div class="player-HRMF">
+                <span class="icon-HRMF"></span>
+                <span class="details-HRMF">Right Midfielder</span>
+            </div>
+            <!-- F -->
+            <div class="player-HLF">
+                <span class="icon-HLF"></span>
+                <span class="details-HLF">Left Forward</span>
+            </div>
+            <div class="player-HCF">
+                <span class="icon-HCF"></span>
+                <span class="details-HCF">Center Forward</span>
+            </div>
+            <div class="player-HRF">
+                <span class="icon-HRF"></span>
+                <span class="details-HRF">Right Forward</span>
+            </div>
+
+            <!-- Away -->
+            <!-- GK -->
+            <div class="player-AGK">
+                <span class="icon-AGK"></span>
+                <span class="details-AGK">Goalkeeper</span>
+            </div>
+            <!-- B -->
+            <div class="player-ALB">
+                <span class="icon-ALB"></span>
+                <span class="details-ALB">Left Back</span>
+            </div>
+            <div class="player-ALCB">
+                <span class="icon-ALCB"></span>
+                <span class="details-ACLB">Left Center Back</span>
+            </div>
+            <div class="player-ARCB">
+                <span class="icon-ARCB"></span>
+                <span class="details-ACRB">Right Center Back</span>
+            </div>
+            <div class="player-ARB">
+                <span class="icon-ARB"></span>
+                <span class="details-ARB">Right Back</span>
+            </div>
+            <!-- MF -->
+            <div class="player-ALMF">
+                <span class="icon-ALMF"></span>
+                <span class="details-ALMF">Left Midfielder</span>
+            </div>
+            <div class="player-ACMF">
+                <span class="icon-ACMF"></span>
+                <span class="details-ACMF">Center Midfielder</span>
+            </div>
+            <div class="player-ARMF">
+                <span class="icon-ARMF"></span>
+                <span class="details-ARMF">Right Midfielder</span>
+            </div>
+            <!-- F -->
+            <div class="player-ALF">
+                <span class="icon-ALF"></span>
+                <span class="details-ALF">Left Forward</span>
+            </div>
+            <div class="player-ACF">
+                <span class="icon-ACF"></span>
+                <span class="details-ACF">Center Forward</span>
+            </div>
+            <div class="player-ARF">
+                <span class="icon-ARF"></span>
+                <span class="details-ARF">Right Forward</span>
+            </div>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color: #121212; color: white;">
+    <div id="input-wrapper-container">
+        <div id="input-wrapper-home" class="input-wrapper">
+            <form action="" id="input-form-home" class="input-form">
+                <span id="name-span-home" class="form-span">
+                    <label for="name-form">Player Name:</label>
+                    <input type="text" id="name-form-home" name="name-form-home" class="name-form">
+                </span>
+                <span id="position-span-home" class="form-span">
+                    <label for="position-select-home">Player Position:</label>
+                    <select name="position-select" id="position-select-home" class="position-select">
+                        <option value="HGK">GK</option>
+                        <option value="HLB">LB</option>
+                        <option value="HLCB">LCB</option>
+                        <option value="HRCB">RCB</option>
+                        <option value="HRB">RB</option>
+                        <option value="HLMF">LMF</option>
+                        <option value="HCMF">CMF</option>
+                        <option value="HRMF">RMF</option>
+                        <option value="HLF">LF</option>
+                        <option value="HCF">CF</option>
+                        <option value="HRF">RF</option>
+                    </select>
+                </span>
+            </form>
+            <button id="add-btn-home" class="add-btn" onclick="createHomePlayer()">Add Player</button>
+        </div>
+        <div id="input-wrapper-away" class="input-wrapper">
+            <form action="" id="input-form-away" class="input-form">
+                <span id="name-span-away" class="form-span">
+                    <label for="name-form">Player Name:</label>
+                    <input type="text" id="name-form-away" name="name-form-away" class="name-form">
+                </span>
+                <span id="position-span-away" class="form-span">
+                    <label for="position-select-away">Player Position:</label>
+                    <select name="position-select" id="position-select-away" class="position-select">
+                        <option value="AGK">GK</option>
+                        <option value="ALB">LB</option>
+                        <option value="ALCB">LCB</option>
+                        <option value="ARCB">RCB</option>
+                        <option value="ARB">RB</option>
+                        <option value="ALMF">LMF</option>
+                        <option value="ACMF">CMF</option>
+                        <option value="ARMF">RMF</option>
+                        <option value="ALF">LF</option>
+                        <option value="ACF">CF</option>
+                        <option value="ARF">RF</option>
+                    </select>
+                </span>
+            </form>
+            <button id="add-btn-away" class="add-btn" onclick="createAwayPlayer()">Add Player</button>
+        </div>
+        <button id="reset-btn" onclick="resetFormation()">Reset</button>
+    </div>
+    <div id="formation-wrapper">
+        <div id="pitch-img-wrapper">
+            <img src="./pitch.jpg" alt="pitch-image" id="pitch-img">
+            
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
